@@ -1,0 +1,1098 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260609234412APW4G2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202606092344126ULFKL</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>LA ORQUESTA SINFÓNICA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Familias de instrumentos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ana López Albacete</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Recurso para trabajar con tercer ciclo de Educación Primaria (5º EP) las características de la orquesta sinfónica, sus secciones y las familias de instrumentos musicales que la componen.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1781040744597</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mq72f80i-p2pc1lxpl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LA ORQUESTA SINFÓNICA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LA ORQUESTA SINFÓNICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LA ORQUESTA SINFÓNICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>LA ORQUESTA SINFÓNICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80i-p2pc1lxpl</odePageId>
+      <odeBlockId>block-1780682038366-339fe8pb0</odeBlockId>
+      <blockName>INTRODUCCIÓN</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80i-p2pc1lxpl</odePageId>
+          <odeBlockId>block-1780682038366-339fe8pb0</odeBlockId>
+          <odeIdeviceId>idevice-1780682038364-lvd59lj0l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1><span style="font-family: 'comic sans ms', sans-serif;">¡EL GRAN VIAJE DE LA ORQUESTA SINFÓNICA!</span></h1>
+<p style="text-align: justify;">¿Te has preguntado alguna vez cómo es posible que más de cien instrumentos diferentes suenen al mismo tiempo y se entiendan a la perfección? ¿Qué secretos esconden los materiales con los que están construidos? ¿Cómo se organiza ese enorme "equipo" que es una orquesta sinfónica?</p>
+<p style="text-align: justify;">A lo largo de este viaje musical te vas a convertir en algo mucho más importante que un simple oyente: ¡vas a ser un investigador musical y un diseñador digital!</p>
+<p style="text-align: justify;"><span style="font-family: 'arial black', sans-serif;"><strong>¿Cuál es nuestro gran desafío?</strong></span><br />El objetivo de esta situación de aprendizaje es resolver un misterio sonoro y visual: clasificar y dominar las familias de instrumentos de la orquesta sinfónica. No lo haremos memorizando un libro de texto, sino construyendo nuestro propio laboratorio multimedia.</p>
+<p style="text-align: justify;">Trabajando en equipo de forma colaborativa, crearéis un Mapa Interactivo Digital donde cualquiera pueda hacer "clic", escuchar el timbre de un instrumento, descubrir sus curiosidades e incluso explorar las ricas tradiciones de nuestra música andaluza.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: right;"><img src="{{context_path}}/content/resources/Gemini_Generated_Image_ow5s67ow5s67ow5s.png" />* Imagen creada con IA (Gemini)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780682038364-lvd59lj0l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1><span style=\"font-family: 'comic sans ms', sans-serif;\">¡EL GRAN VIAJE DE LA ORQUESTA SINFÓNICA!</span></h1>\n<p style=\"text-align: justify;\">¿Te has preguntado alguna vez cómo es posible que más de cien instrumentos diferentes suenen al mismo tiempo y se entiendan a la perfección? ¿Qué secretos esconden los materiales con los que están construidos? ¿Cómo se organiza ese enorme \"equipo\" que es una orquesta sinfónica?</p>\n<p style=\"text-align: justify;\">A lo largo de este viaje musical te vas a convertir en algo mucho más importante que un simple oyente: ¡vas a ser un investigador musical y un diseñador digital!</p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'arial black', sans-serif;\"><strong>¿Cuál es nuestro gran desafío?</strong></span><br />El objetivo de esta situación de aprendizaje es resolver un misterio sonoro y visual: clasificar y dominar las familias de instrumentos de la orquesta sinfónica. No lo haremos memorizando un libro de texto, sino construyendo nuestro propio laboratorio multimedia.</p>\n<p style=\"text-align: justify;\">Trabajando en equipo de forma colaborativa, crearéis un Mapa Interactivo Digital donde cualquiera pueda hacer \"clic\", escuchar el timbre de un instrumento, descubrir sus curiosidades e incluso explorar las ricas tradiciones de nuestra música andaluza.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: right;\"><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_ow5s67ow5s67ow5s.png\" />* Imagen creada con IA (Gemini)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mq72f80i-p2pc1lxpl</odePageId>
+      <odeBlockId>block-1780683332286-it9l0k2vt</odeBlockId>
+      <blockName>RUTA DE APRENDIZAJE</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80i-p2pc1lxpl</odePageId>
+          <odeBlockId>block-1780683332286-it9l0k2vt</odeBlockId>
+          <odeIdeviceId>idevice-1780683332285-eua7pgtlh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><h2><strong>¿Qué vamos a trabajar?</strong></h2>
+<p style="text-align: justify;">Para conseguir nuestra insignia de expertos de la orquesta, pasaremos por tres grandes misiones:</p>
+<p style="text-align: justify;"><strong>Misión 1: Investigar y filtrar (sesión 1): </strong>Abriremos bien los oídos con la rutina "Veo, pienso y me pregunto". Aprenderemos a navegar por internet de forma segura usando "Wakelet" para buscar y seleccionar sonidos e información real, separando la calidad de la cantidad.<br /><strong>Misión 2: Diseñar y crear (sesión 2): </strong>Nos meteremos de lleno en el papel de creadores digitales. Utilizando Canva, daremos forma a un mapa interactivo donde insertaremos audios, imágenes y textos sorprendentes sobre los instrumentos que hayamos investigado.<br /><strong>Misión 3: Compartir y demostrar (sesión 3):</strong> Celebraremos una "Feria de muestras" virtual para aprender de los proyectos de nuestros compañeros. Para terminar, nos enfrentaremos a un desafío final en Kahoot para demostrar quién se ha convertido en el auténtico director o directora de la orquesta.</p>
+<h2><br /><strong>¿Qué vas a conseguir al terminar?</strong></h2>
+<p style="text-align: justify;"><br />No solo sabrás distinguir el sonido de un oboe del de un clarinete o un violín. Además, aprenderás a trabajar en equipo respetando las ideas de los demás, a usar herramientas digitales como un profesional y a crear contenidos en la red de manera responsable y creativa.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;">En el siguiente <a href="https://canva.link/n4sfebyl3elnm6j" title="">enlace</a> podrás acceder a la presentación del proyecto educativo.</p>
+<p style="text-align: justify;"><a href="https://canva.link/n4sfebyl3elnm6j" title="LA ORQUESTA SINFÓNICA">LA ORQUESTA SINFÓNICA</a></p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="*Evolución de la orquesta sinfónica" data-text-a="*Evolución de la orquesta sinfónica" data-text-b="*Evolución de la orquesta sinfónica"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p>La orquesta ha ido evolucionando a lo largo de los años, cambiando el número de componentes e incluso las características de sus instrumentos. En la siguiente imagen podrás ver sus evolución:</p>
+<p> <img src="{{context_path}}/content/resources/mceclip5.png" /></p>
+<p style="text-align: right;">*Imagen creada con IA</p></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780683332285-eua7pgtlh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><h2><strong>¿Qué vamos a trabajar?</strong></h2>\n<p style=\"text-align: justify;\">Para conseguir nuestra insignia de expertos de la orquesta, pasaremos por tres grandes misiones:</p>\n<p style=\"text-align: justify;\"><strong>Misión 1: Investigar y filtrar (sesión 1): </strong>Abriremos bien los oídos con la rutina \"Veo, pienso y me pregunto\". Aprenderemos a navegar por internet de forma segura usando \"Wakelet\" para buscar y seleccionar sonidos e información real, separando la calidad de la cantidad.<br /><strong>Misión 2: Diseñar y crear (sesión 2): </strong>Nos meteremos de lleno en el papel de creadores digitales. Utilizando Canva, daremos forma a un mapa interactivo donde insertaremos audios, imágenes y textos sorprendentes sobre los instrumentos que hayamos investigado.<br /><strong>Misión 3: Compartir y demostrar (sesión 3):</strong> Celebraremos una \"Feria de muestras\" virtual para aprender de los proyectos de nuestros compañeros. Para terminar, nos enfrentaremos a un desafío final en Kahoot para demostrar quién se ha convertido en el auténtico director o directora de la orquesta.</p>\n<h2><br /><strong>¿Qué vas a conseguir al terminar?</strong></h2>\n<p style=\"text-align: justify;\"><br />No solo sabrás distinguir el sonido de un oboe del de un clarinete o un violín. Además, aprenderás a trabajar en equipo respetando las ideas de los demás, a usar herramientas digitales como un profesional y a crear contenidos en la red de manera responsable y creativa.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\">En el siguiente <a href=\"https://canva.link/n4sfebyl3elnm6j\" title=\"\">enlace</a> podrás acceder a la presentación del proyecto educativo.</p>\n<p style=\"text-align: justify;\"><a href=\"https://canva.link/n4sfebyl3elnm6j\" title=\"LA ORQUESTA SINFÓNICA\">LA ORQUESTA SINFÓNICA</a></p><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"*Evolución de la orquesta sinfónica\" data-text-a=\"*Evolución de la orquesta sinfónica\" data-text-b=\"*Evolución de la orquesta sinfónica\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><p>La orquesta ha ido evolucionando a lo largo de los años, cambiando el número de componentes e incluso las características de sus instrumentos. En la siguiente imagen podrás ver sus evolución:</p>\n<p> <img src=\"{{context_path}}/content/resources/mceclip5.png\" /></p>\n<p style=\"text-align: right;\">*Imagen creada con IA</p></div></div>","textFeedbackInput":"*Evolución de la orquesta sinfónica","textFeedbackTextarea":"<p>La orquesta ha ido evolucionando a lo largo de los años, cambiando el número de componentes e incluso las características de sus instrumentos. En la siguiente imagen podrás ver sus evolución:</p>\n<p> <img src=\"{{context_path}}/content/resources/mceclip5.png\" /></p>\n<p style=\"text-align: right;\">*Imagen creada con IA</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80j-qqcgt542p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>SESIONES DE TRABAJO</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIONES DE TRABAJO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SESIONES DE TRABAJO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>SESIONES DE TRABAJO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80j-qqcgt542p</odePageId>
+      <odeBlockId>block-1780997154823-v8bd5e1vr</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80j-qqcgt542p</odePageId>
+          <odeBlockId>block-1780997154823-v8bd5e1vr</odeBlockId>
+          <odeIdeviceId>idevice-1780997154821-pey54wdis</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje está planificada para llevarla a cabo en 3 sesiones de trabajos. En la siguiente imagen podemos visualizar la línea de trabajo a llevar a cabo:</p>
+<p><img src="{{context_path}}/content/resources/mceclip4.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780997154821-pey54wdis","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje está planificada para llevarla a cabo en 3 sesiones de trabajos. En la siguiente imagen podemos visualizar la línea de trabajo a llevar a cabo:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80j-aql8w640x</odePageId>
+  <odeParentPageId>page-mq72f80j-qqcgt542p</odeParentPageId>
+  <pageName>MISIÓN 1. RUTINA DE PENSAMIENTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 1. RUTINA DE PENSAMIENTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 1. RUTINA DE PENSAMIENTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MISIÓN 1. RUTINA DE PENSAMIENTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80j-aql8w640x</odePageId>
+      <odeBlockId>block-1780938406648-yy6yzyn4d</odeBlockId>
+      <blockName>Veo, pienso y me pregunto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80j-aql8w640x</odePageId>
+          <odeBlockId>block-1780938406648-yy6yzyn4d</odeBlockId>
+          <odeIdeviceId>idevice-1780938406643-dtgj39msb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Arrancaremos con la actividad "Veo, pienso y me pregunto: La orquesta sinfónica", una primera actividad diseñada para activar nuestros sentidos en gran grupo mediante el visionado de una orquesta sinfónica en plena acción y conocer de los conocimientos con los que parte nuestro alumnado. Mientras la música suena, prestaremos atención a las formas de los instrumentos, los gestos de los músicos y la variedad de los alturas musicales. Al terminar la proyección, utilizaremos la herramienta digital "Mentimeter" desde nuestros dispositivos o la pantalla del aula para construir un gran muro de ideas colaborativo en tiempo real; allí recogeremos qué elementos o materiales logramos identificar a simple vista (veo), qué nos transmite esos sonidos y cómo creemos que se organizan para tocar a la vez (pienso), y qué grandes dudas o misterios nos despierta el funcionamiento de la orquesta (me pregunto). Esta dinámica interactiva nos servirá para debatir con respeto, compartir nuestras primeras impresiones y encender la chispa de la curiosidad antes de comenzar a investigar en equipo.</p>
+<p><br /></p>
+<p>El vídeo que veremos será la orquesta sinfónica Simón Bolívar interpretando el Danzón nº 2 de Arturo Márquez. </p>
+<p><a href="https://www.youtube.com/watch?v=_1ynC1RB3kY" title="">DANZÓN Nº2 - ARTURO MÁRQUEZ</a></p>
+<p>Autoría/Licencia: "Danzón No. 2" (A. Márquez). Dir: Gustavo Dudamel / OSSBV. Grabación audiovisual © BBC / Deutsche Grammophon". "Licencia Estándar de YouTube (Todos los derechos reservados)".</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780938406643-dtgj39msb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Arrancaremos con la actividad \"Veo, pienso y me pregunto: La orquesta sinfónica\", una primera actividad diseñada para activar nuestros sentidos en gran grupo mediante el visionado de una orquesta sinfónica en plena acción y conocer de los conocimientos con los que parte nuestro alumnado. Mientras la música suena, prestaremos atención a las formas de los instrumentos, los gestos de los músicos y la variedad de los alturas musicales. Al terminar la proyección, utilizaremos la herramienta digital \"Mentimeter\" desde nuestros dispositivos o la pantalla del aula para construir un gran muro de ideas colaborativo en tiempo real; allí recogeremos qué elementos o materiales logramos identificar a simple vista (veo), qué nos transmite esos sonidos y cómo creemos que se organizan para tocar a la vez (pienso), y qué grandes dudas o misterios nos despierta el funcionamiento de la orquesta (me pregunto). Esta dinámica interactiva nos servirá para debatir con respeto, compartir nuestras primeras impresiones y encender la chispa de la curiosidad antes de comenzar a investigar en equipo.</p>\n<p><br /></p>\n<p>El vídeo que veremos será la orquesta sinfónica Simón Bolívar interpretando el Danzón nº 2 de Arturo Márquez. </p>\n<p><a href=\"https://www.youtube.com/watch?v=_1ynC1RB3kY\" title=\"\">DANZÓN Nº2 - ARTURO MÁRQUEZ</a></p>\n<p>Autoría/Licencia: \"Danzón No. 2\" (A. Márquez). Dir: Gustavo Dudamel / OSSBV. Grabación audiovisual © BBC / Deutsche Grammophon\". \"Licencia Estándar de YouTube (Todos los derechos reservados)\".</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80j-xe7szldvq</odePageId>
+  <odeParentPageId>page-mq72f80j-qqcgt542p</odeParentPageId>
+  <pageName>MISIÓN 2. INVESTIGAMOS</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 2. INVESTIGAMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 2. INVESTIGAMOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MISIÓN 2. INVESTIGAMOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80j-xe7szldvq</odePageId>
+      <odeBlockId>block-1780937313039-mox7abzut</odeBlockId>
+      <blockName>Exploración y selección de recursos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80j-xe7szldvq</odePageId>
+          <odeBlockId>block-1780937313039-mox7abzut</odeBlockId>
+          <odeIdeviceId>idevice-1780937313037-1rk4gtn4v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Durante esta tarea donde investigaremos sobre la orquesta sinfónica, nos organizaremos en pequeños grupos cooperativos para convertirnos en verdaderos detectives de la música. Cada equipo asumirá el reto de investigar una sección orquestal específica, donde el alumnado navegará por un repositorio creado en WAKELET, escuchará con atención los timbres y alturas, filtrará la información esencial y seleccionar los recursos más representativos para registrar sus características físicas y mecánicas.  </p>
+<p style="text-align: justify;">Haciendo uso de de Wakelet, un entorno digital seguro donde encontraréis una cuidada selección de enlaces, vídeos y bancos de sonido libres de publicidad.</p>
+<p style="text-align: justify;">A través del siguiente enlace encontrarás información visual, sonora y escrita sobre la orquesta sinfónica y las familias de instrumentos musicales.</p>
+<p><a href="https://wakelet.com/wake/j7tE_ExhN0Y9RB0B_-cLk" target="_blank" rel="noopener" title="">Wakelet sobre la orquesta sinfónica y las familias de instrumentos</a></p>
+<p><br /></p>
+<p>No olvides que para buscar información y crear un trabajo digital, es importante seguir una serie de reglas:</p>
+<p> <img src="{{context_path}}/content/resources/mceclip0.jpg" /></p>
+<p><span style="font-size: 10pt;">*Autoría: Infografía creada mediante Canva por Ana López Albacete (2026).</span><br /><span style="font-size: 10pt;">*Licencia: Publicado bajo licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</span></p>
+<p></p>
+<p><span style="font-size: 12pt;"><em>Por otro lado, adjunto mi <a href="https://www.symbaloo.com/shared/AAAAAzp3EawAA41_W3cc7g==" title="">SYMBALOO</a> a modo de ejemplo como herramienta de curación de contenido.</em></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780937313037-1rk4gtn4v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Durante esta tarea donde investigaremos sobre la orquesta sinfónica, nos organizaremos en pequeños grupos cooperativos para convertirnos en verdaderos detectives de la música. Cada equipo asumirá el reto de investigar una sección orquestal específica, donde el alumnado navegará por un repositorio creado en WAKELET, escuchará con atención los timbres y alturas, filtrará la información esencial y seleccionar los recursos más representativos para registrar sus características físicas y mecánicas.  </p>\n<p style=\"text-align: justify;\">Haciendo uso de de Wakelet, un entorno digital seguro donde encontraréis una cuidada selección de enlaces, vídeos y bancos de sonido libres de publicidad.</p>\n<p style=\"text-align: justify;\">A través del siguiente enlace encontrarás información visual, sonora y escrita sobre la orquesta sinfónica y las familias de instrumentos musicales.</p>\n<p><a href=\"https://wakelet.com/wake/j7tE_ExhN0Y9RB0B_-cLk\" target=\"_blank\" rel=\"noopener\" title=\"\">Wakelet sobre la orquesta sinfónica y las familias de instrumentos</a></p>\n<p><br /></p>\n<p>No olvides que para buscar información y crear un trabajo digital, es importante seguir una serie de reglas:</p>\n<p> <img src=\"{{context_path}}/content/resources/mceclip0.jpg\" /></p>\n<p><span style=\"font-size: 10pt;\">*Autoría: Infografía creada mediante Canva por Ana López Albacete (2026).</span><br /><span style=\"font-size: 10pt;\">*Licencia: Publicado bajo licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</span></p>\n<p></p>\n<p><span style=\"font-size: 12pt;\"><em>Por otro lado, adjunto mi <a href=\"https://www.symbaloo.com/shared/AAAAAzp3EawAA41_W3cc7g==\" title=\"\">SYMBALOO</a> a modo de ejemplo como herramienta de curación de contenido.</em></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80j-3tbn83k06</odePageId>
+  <odeParentPageId>page-mq72f80j-qqcgt542p</odeParentPageId>
+  <pageName>MISIÓN 3. DISEÑO</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 3. DISEÑO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 3. DISEÑO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MISIÓN 3. DISEÑO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80j-3tbn83k06</odePageId>
+      <odeBlockId>block-1780938935753-prku20lpw</odeBlockId>
+      <blockName>Nuestro mapa interactivo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80j-3tbn83k06</odePageId>
+          <odeBlockId>block-1780938935753-prku20lpw</odeBlockId>
+          <odeIdeviceId>idevice-1780938935751-r8oc6ndzj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Entrando de lleno en la segunda sesión, dedicaremos toda la sesión a la fase de "Diseño de mapa interactivo", el momento donde daremos forma visual a vuestras investigaciones. Utilizando la herramienta de diseño Canva, cada equipo colaborará en tiempo real sobre un mismo mapa digital para maquetar un póster interactivo de la familia instrumental asignada. Cada miembro del grupo desempeñará un función clave dentro del equipo (coordinación, diseño, edición técnica...) para asegurar un resultado final equilibrado y respetuoso con la diversidad del grupo. La tarea consistirá en colocar estratégicamente "puntos interactivos" sobre una imagen limpia de la sección; al pulsar sobre ellos, se desplegarán ventanas emergentes con los audios reales que habéis recopilado, textos descriptivos cortos y curiosidades sorprendentes de cada instrumento, permitiendo exprimir al máximo vuestra creatividad artística y tecnológica.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780938935751-r8oc6ndzj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Entrando de lleno en la segunda sesión, dedicaremos toda la sesión a la fase de \"Diseño de mapa interactivo\", el momento donde daremos forma visual a vuestras investigaciones. Utilizando la herramienta de diseño Canva, cada equipo colaborará en tiempo real sobre un mismo mapa digital para maquetar un póster interactivo de la familia instrumental asignada. Cada miembro del grupo desempeñará un función clave dentro del equipo (coordinación, diseño, edición técnica...) para asegurar un resultado final equilibrado y respetuoso con la diversidad del grupo. La tarea consistirá en colocar estratégicamente \"puntos interactivos\" sobre una imagen limpia de la sección; al pulsar sobre ellos, se desplegarán ventanas emergentes con los audios reales que habéis recopilado, textos descriptivos cortos y curiosidades sorprendentes de cada instrumento, permitiendo exprimir al máximo vuestra creatividad artística y tecnológica.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80k-ovnzbfyz9</odePageId>
+  <odeParentPageId>page-mq72f80j-qqcgt542p</odeParentPageId>
+  <pageName>MISIÓN 4. EXPOSICIÓN</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 4. EXPOSICIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 4. EXPOSICIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MISIÓN 4. EXPOSICIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80k-ovnzbfyz9</odePageId>
+      <odeBlockId>block-1780938980996-6qsrux7vu</odeBlockId>
+      <blockName>Feria de muestras</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80k-ovnzbfyz9</odePageId>
+          <odeBlockId>block-1780938980996-6qsrux7vu</odeBlockId>
+          <odeIdeviceId>idevice-1780938980995-63iy154rb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Al inicio de la tercera sesión llegará el momento de la actividad "Exposición: Feria de muestras", un espacio dedicado a compartir y valorar el trabajo de todo el grupo clase. Organizados en equipos navegarán de forma autónoma por los lienzos de Canva creados por el resto de los grupos, teniendo la oportunidad de interactuar de manera activa del resto de las familias instrumentales. La tarea consistirá en explorar estas producciones, escuchando la variedad tímbrica de toda la orquesta y analizando las técnicas y medios vinculados a ellas. Durante esta feria virtual, podrán intercambiar impresiones de forma creativa y respetuosa, utilizando elementos del lenguaje artístico para valorar el esfuerzo ajeno y aprender de forma comunitaria.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780938980995-63iy154rb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Al inicio de la tercera sesión llegará el momento de la actividad \"Exposición: Feria de muestras\", un espacio dedicado a compartir y valorar el trabajo de todo el grupo clase. Organizados en equipos navegarán de forma autónoma por los lienzos de Canva creados por el resto de los grupos, teniendo la oportunidad de interactuar de manera activa del resto de las familias instrumentales. La tarea consistirá en explorar estas producciones, escuchando la variedad tímbrica de toda la orquesta y analizando las técnicas y medios vinculados a ellas. Durante esta feria virtual, podrán intercambiar impresiones de forma creativa y respetuosa, utilizando elementos del lenguaje artístico para valorar el esfuerzo ajeno y aprender de forma comunitaria.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80k-q3njjh51f</odePageId>
+  <odeParentPageId>page-mq72f80j-qqcgt542p</odeParentPageId>
+  <pageName>MISIÓN 5. DESAFIO FINAL</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 5. DESAFIO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MISIÓN 5. DESAFIO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>MISIÓN 5. DESAFIO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80k-q3njjh51f</odePageId>
+      <odeBlockId>block-1780939008328-97ndll6wz</odeBlockId>
+      <blockName>Test interactivo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80k-q3njjh51f</odePageId>
+          <odeBlockId>block-1780939008328-97ndll6wz</odeBlockId>
+          <odeIdeviceId>idevice-1780939008327-ihbyc1e91</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Como broche de oro para nuestro proyecto, dedicaremos los últimos 20 minutos a la fase de "Evaluación: Desafío final", una emocionante experiencia gamificada en la que la participación será de carácter individual. A través de la plataforma Kahoot, el alumnado se enfrentará a un concurso en tiempo real diseñado para poner a prueba todo lo que han descubierto durante las sesiones de trabajo. Las preguntas retarán a identificar instrumentos por su timbre, clasificarlos correctamente en su familia, reconocer sus elementos característicos o señalar su ubicación dentro de la orquesta sinfónica. Más allá de la puntuación, este juego digital servirá como una herramienta de autoevaluación muy divertida para consolidar los conocimientos, desarrollar un criterio propio de valoración y celebrar, con una actitud abierta y festiva, el gran éxito de vuestro paso por este proyecto musical.</p>
+<p style="text-align: justify;"><a href="https://create.kahoot.it/share/la-orquesta-sinfonica/82ec3695-cc26-4b0a-9477-d3535f6d8c49" title="">Enlace a KAHOOT "La orquesta sinfónica"</a></p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780939008327-ihbyc1e91","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Como broche de oro para nuestro proyecto, dedicaremos los últimos 20 minutos a la fase de \"Evaluación: Desafío final\", una emocionante experiencia gamificada en la que la participación será de carácter individual. A través de la plataforma Kahoot, el alumnado se enfrentará a un concurso en tiempo real diseñado para poner a prueba todo lo que han descubierto durante las sesiones de trabajo. Las preguntas retarán a identificar instrumentos por su timbre, clasificarlos correctamente en su familia, reconocer sus elementos característicos o señalar su ubicación dentro de la orquesta sinfónica. Más allá de la puntuación, este juego digital servirá como una herramienta de autoevaluación muy divertida para consolidar los conocimientos, desarrollar un criterio propio de valoración y celebrar, con una actitud abierta y festiva, el gran éxito de vuestro paso por este proyecto musical.</p>\n<p style=\"text-align: justify;\"><a href=\"https://create.kahoot.it/share/la-orquesta-sinfonica/82ec3695-cc26-4b0a-9477-d3535f6d8c49\" title=\"\">Enlace a KAHOOT \"La orquesta sinfónica\"</a></p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1781039173584-ec9xtetg6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1781039173584-ec9xtetg6</odePageId>
+      <odeBlockId>block-1781039194507-gs0j0p63n</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1781039173584-ec9xtetg6</odePageId>
+          <odeBlockId>block-1781039194507-gs0j0p63n</odeBlockId>
+          <odeIdeviceId>idevice-1781039194506-9pzhhoacr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En lo que respecta a la evaluación de este proyecto titulado “La orquesta sinfónica” llevaré a cabo varios instrumentos de evaluación.</p>
+<p style="text-align: justify;">Por un lado, se evaluará todo el proceso de búsqueda de información y creación de un mapa interactivo realizado en pequeño grupo, así como su exposición. Para todo este proceso utilizaré una <a href="https://canva.link/mpt2vd31zc1dy1g" title="">rúbrica</a> donde se detallan todos los ítems a evaluar, así como su correspondencia con los criterios de evaluación (C.E.) del área.</p>
+<p style="text-align: justify;">De igual manera, el alumnado evaluará su proceso de aprendizaje y trabajo a través de una <a href="https://canva.link/mpt2vd31zc1dy1g" title="">diana de evaluación</a>.</p>
+<p style="text-align: justify;">Por otro lado, en la última sesión de trabajo realizaremos una prueba gamificada para comprobar si nuestro alumnado ha adquirido los saberes básicos trabajados a lo largo de la situación de aprendizaje. Para ello estamos utilizando como instrumento de evaluación un cuestionario tipo test dentro de la plataforma <a href="https://create.kahoot.it/share/la-orquesta-sinfonica/82ec3695-cc26-4b0a-9477-d3535f6d8c49" title="">Kahoot</a>.</p>
+<p style="text-align: justify;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781039194506-9pzhhoacr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En lo que respecta a la evaluación de este proyecto titulado “La orquesta sinfónica” llevaré a cabo varios instrumentos de evaluación.</p>\n<p style=\"text-align: justify;\">Por un lado, se evaluará todo el proceso de búsqueda de información y creación de un mapa interactivo realizado en pequeño grupo, así como su exposición. Para todo este proceso utilizaré una <a href=\"https://canva.link/mpt2vd31zc1dy1g\" title=\"\">rúbrica</a> donde se detallan todos los ítems a evaluar, así como su correspondencia con los criterios de evaluación (C.E.) del área.</p>\n<p style=\"text-align: justify;\">De igual manera, el alumnado evaluará su proceso de aprendizaje y trabajo a través de una <a href=\"https://canva.link/mpt2vd31zc1dy1g\" title=\"\">diana de evaluación</a>.</p>\n<p style=\"text-align: justify;\">Por otro lado, en la última sesión de trabajo realizaremos una prueba gamificada para comprobar si nuestro alumnado ha adquirido los saberes básicos trabajados a lo largo de la situación de aprendizaje. Para ello estamos utilizando como instrumento de evaluación un cuestionario tipo test dentro de la plataforma <a href=\"https://create.kahoot.it/share/la-orquesta-sinfonica/82ec3695-cc26-4b0a-9477-d3535f6d8c49\" title=\"\">Kahoot</a>.</p>\n<p style=\"text-align: justify;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80k-s1c8q97lo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80k-s1c8q97lo</odePageId>
+      <odeBlockId>block-1780996959593-9gbqwzh14</odeBlockId>
+      <blockName>Guía Didáctica</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80k-s1c8q97lo</odePageId>
+          <odeBlockId>block-1780996959593-9gbqwzh14</odeBlockId>
+          <odeIdeviceId>idevice-1780996959591-c36dkx0nr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto titulado "La Orquesta Sinfónica" se enmarca dentro del área de Educación Artística del tercer ciclo de Educación Primaria.<img src="{{context_path}}/content/resources/mceclip3.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780996959591-c36dkx0nr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto titulado \"La Orquesta Sinfónica\" se enmarca dentro del área de Educación Artística del tercer ciclo de Educación Primaria.<img src=\"{{context_path}}/content/resources/mceclip3.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq72f80k-fcyblbnbp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS Y DESCARGA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS Y DESCARGA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS Y DESCARGA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq72f80k-fcyblbnbp</odePageId>
+      <odeBlockId>block-1781039541950-wlj1engef</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq72f80k-fcyblbnbp</odePageId>
+          <odeBlockId>block-1781039541950-wlj1engef</odeBlockId>
+          <odeIdeviceId>idevice-1781039541949-1i8gdmehf</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">LA ORQUESTA SINFÓNICA</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked">Recurso elaborado para trabajar la orquesta sinfónica y familias de instrumentos musicales con el alumnado de tercer ciclo de educación primaria.</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Ana López Albacete</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
